@@ -1,0 +1,10 @@
+{
+  "extends": ["@react-native/typescript-config", "./tsconfig.base.json"],
+  "compilerOptions": {
+    "customConditions": ["react-native-strict-api", "react-native"],
+    // Avoid auto-including Node or Vite types
+    "types": []
+  },
+  "include": ["src"],
+  "exclude": ["**/*.web.ts", "**/*.web.tsx"]
+}

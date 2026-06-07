@@ -1,0 +1,11 @@
+{
+  "extends": ["./tsconfig.base.json"],
+  "compilerOptions": {
+    "lib": ["es2023", "dom", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    // Avoid auto-including Node or RNA types
+    "types": ["vite/client"]
+  },
+  "include": ["src"],
+  "exclude": ["**/*.native.ts", "**/*.native.tsx"]
+}

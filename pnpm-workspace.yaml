@@ -1,0 +1,14 @@
+catalog:
+  "@react-native/typescript-config": 0.85.3
+  "@types/react": 19.2.15
+  "@types/react-dom": 19.2.3
+  react: 19.2.6
+  react-dom: 19.2.6
+  tamagui: 2.0.0
+  throw-expression: 2.1.0
+  typescript: 6.0.3
+  vite: 8.0.14
+
+engineStrict: true
+dedupePeerDependents: true
+dedupePeers: true

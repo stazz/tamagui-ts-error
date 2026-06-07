@@ -1,0 +1,4 @@
+.vscode
+.pnpm-store
+.corepack
+node_modules

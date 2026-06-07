@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    // FE code is always bundled, so use these settings
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    // Permit writing `.ts` in import specifiers, for code shared between FE and BE.
+    // Requires noEmit (set below).
+    "allowImportingTsExtensions": true,
+
+    // Use all default strcit checks
+    "strict": true,
+    // Also treat optional property types strictly
+    "exactOptionalPropertyTypes": true,
+    // For compatibility with Node's --experimental-strip-types
+    "erasableSyntaxOnly": true,
+    // Treat non-type imports only used in type context as errors
+    "verbatimModuleSyntax": true,
+    // Use TSC only for typecheck - never emit anything
+    "noEmit": true,
+    "declaration": false,
+    "sourceMap": false,
+    "incremental": false,
+    // No JS imports
+    "allowJs": false,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    // More verbose, but also more debuggable error messages
+    "noErrorTruncation": true,
+    // External libraries might have some TS code which potentially not compatible with TSC used in this project, so skip this
+    // Also makes type-checking faster
+    "skipLibCheck": true
+  }
+}
