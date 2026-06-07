@@ -1,0 +1,17 @@
+diff --git a/package.json b/package.json
+index b3d20a38a80fe12a482e9420b667216d7339a788..1face4f264a30dea7c1ad2cb693bf0ef43dcc1ed 100644
+--- a/package.json
++++ b/package.json
+@@ -14,8 +14,11 @@
+   "exports": {
+     "./package.json": "./package.json",
+     ".": {
++      "react-native": {
++        "types": "./src/index.native.ts",
++        "default": "./dist/esm/index.native.js"
++      },
+       "types": "./src/index.ts",
+-      "react-native": "./dist/esm/index.native.js",
+       "browser": "./dist/esm/index.mjs",
+       "module": "./dist/esm/index.mjs",
+       "import": "./dist/esm/index.mjs",

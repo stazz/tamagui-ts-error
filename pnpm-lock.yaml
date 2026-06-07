@@ -234,6 +234,9 @@ catalogs:
       specifier: 8.0.14
       version: 8.0.14
 
+patchedDependencies:
+  '@tamagui/element@2.0.0': ddb3dcf4b7d07cf4146c2bc0222e062d24c04c11a6990cda9ca8c5997f76113e
+
 importers:
 
   .:
@@ -2588,7 +2591,7 @@ snapshots:
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@tamagui/element@2.0.0(react@19.2.6)':
+  '@tamagui/element@2.0.0(patch_hash=ddb3dcf4b7d07cf4146c2bc0222e062d24c04c11a6990cda9ca8c5997f76113e)(react@19.2.6)':
     dependencies:
       '@tamagui/compose-refs': 2.0.0(react@19.2.6)
       react: 19.2.6
@@ -2712,7 +2715,7 @@ snapshots:
   '@tamagui/input@2.0.0(react-dom@19.2.6)(react@19.2.6)':
     dependencies:
       '@tamagui/core': 2.0.0(react-dom@19.2.6)(react@19.2.6)
-      '@tamagui/element': 2.0.0(react@19.2.6)
+      '@tamagui/element': 2.0.0(patch_hash=ddb3dcf4b7d07cf4146c2bc0222e062d24c04c11a6990cda9ca8c5997f76113e)(react@19.2.6)
       '@tamagui/focusable': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/font-size': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/get-button-sized': 2.0.0(react-dom@19.2.6)(react@19.2.6)
@@ -3096,7 +3099,7 @@ snapshots:
       '@tamagui/constants': 2.0.0(react@19.2.6)
       '@tamagui/core': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/create-context': 2.0.0(react@19.2.6)
-      '@tamagui/element': 2.0.0(react@19.2.6)
+      '@tamagui/element': 2.0.0(patch_hash=ddb3dcf4b7d07cf4146c2bc0222e062d24c04c11a6990cda9ca8c5997f76113e)(react@19.2.6)
       '@tamagui/get-button-sized': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/group': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/helpers': 2.0.0(react@19.2.6)
@@ -4132,7 +4135,7 @@ snapshots:
       '@tamagui/create-context': 2.0.0(react@19.2.6)
       '@tamagui/create-menu': 2.0.0(react-dom@19.2.6)(react-native@0.85.3)(react@19.2.6)
       '@tamagui/dialog': 2.0.0(react-dom@19.2.6)(react@19.2.6)
-      '@tamagui/element': 2.0.0(react@19.2.6)
+      '@tamagui/element': 2.0.0(patch_hash=ddb3dcf4b7d07cf4146c2bc0222e062d24c04c11a6990cda9ca8c5997f76113e)(react@19.2.6)
       '@tamagui/elements': 2.0.0(react-dom@19.2.6)(react@19.2.6)
       '@tamagui/fake-react-native': 2.0.0
       '@tamagui/focusable': 2.0.0(react-dom@19.2.6)(react@19.2.6)

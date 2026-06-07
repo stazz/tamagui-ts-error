@@ -12,3 +12,6 @@ catalog:
 engineStrict: true
 dedupePeerDependents: true
 dedupePeers: true
+
+patchedDependencies:
+  "@tamagui/element@2.0.0": patches/@tamagui__element@2.0.0.patch
